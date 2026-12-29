@@ -1,0 +1,33 @@
+N=1000000000 block=1048576 threads=4 seconds=68.61
+phi checkpoint=1000 count=481 longest_missing=8 ending=971
+phi checkpoint=10000 count=4687 longest_missing=11 ending=8480
+phi checkpoint=100000 count=46092 longest_missing=16 ending=25423
+phi checkpoint=1000000 count=454890 longest_missing=19 ending=532039
+phi checkpoint=10000000 count=4513837 longest_missing=25 ending=2711062
+phi checkpoint=100000000 count=44969470 longest_missing=27 ending=64676629
+phi checkpoint=1000000000 count=448994114 longest_missing=34 ending=868121802
+phi final count=448994114 longest_missing=34 ending=868121802 fnv1a=61dca8b12874df10
+sigma checkpoint=1000 count=321 longest_missing=14 ending=584
+sigma checkpoint=10000 count=3117 longest_missing=20 ending=7747
+sigma checkpoint=100000 count=31128 longest_missing=32 ending=76852
+sigma checkpoint=1000000 count=310645 longest_missing=36 ending=399044
+sigma checkpoint=10000000 count=3100414 longest_missing=42 ending=9445497
+sigma checkpoint=100000000 count=31013417 longest_missing=48 ending=48421054
+sigma checkpoint=1000000000 count=310453471 longest_missing=54 ending=302793840
+sigma final count=310453471 longest_missing=54 ending=302793840 fnv1a=b19669869d03dd8a
+tau checkpoint=1000 count=671 longest_missing=4 ending=158
+tau checkpoint=10000 count=6734 longest_missing=6 ending=3861
+tau checkpoint=100000 count=67199 longest_missing=6 ending=3861
+tau checkpoint=1000000 count=670226 longest_missing=9 ending=622260
+tau checkpoint=10000000 count=6688773 longest_missing=9 ending=622260
+tau checkpoint=100000000 count=66738236 longest_missing=12 ending=92243468
+tau checkpoint=1000000000 count=666247466 longest_missing=12 ending=92243468
+tau final count=666247466 longest_missing=12 ending=92243468 fnv1a=22e6bb70da9ed5a5
+omega checkpoint=1000 count=734 longest_missing=2 ending=86
+omega checkpoint=10000 count=7121 longest_missing=3 ending=2823
+omega checkpoint=100000 count=70641 longest_missing=3 ending=2823
+omega checkpoint=1000000 count=701681 longest_missing=4 ending=136348
+omega checkpoint=10000000 count=6964176 longest_missing=4 ending=136348
+omega checkpoint=100000000 count=69238638 longest_missing=5 ending=20698319
+omega checkpoint=1000000000 count=689360729 longest_missing=5 ending=20698319
+omega final count=689360729 longest_missing=5 ending=20698319 fnv1a=2b93883abe0fe5f5
