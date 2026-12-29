@@ -53,5 +53,5 @@ bitmap hashes. `verify822.py` (stdlib only, ~5 s) recomputes the census
 to 10^6 with independent Python sieves, checks the table and the Balsa
 10^8 control, and rejects a perturbed count.
 
-AI assistance (Claude, Anthropic) declared: code and computation were
+AI assistance (Muse, Meta) declared: code and computation were
 produced with AI assistance; signed Aleznox.
